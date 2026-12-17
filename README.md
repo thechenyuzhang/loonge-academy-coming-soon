@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Loong.Academy
 
-## Getting Started
+A single-page directory for students exploring course planning and academic support. It separates one destination a visitor can open from two ideas still marked **Coming Soon**.
 
-First, run the development server:
+| Card | What a visitor can do |
+| --- | --- |
+| PlanMyCourses | Open [planmycourses.com](https://planmycourses.com) in a separate tab. |
+| Networking Assistant | Read a short proposal for follow-up recommendations. |
+| AI Learning Assistant | Read the concept for personalized tutoring. |
 
-```bash
+The linked site operates separately. This repository contains the directory UI, with no student records, recommendation service or registration flow.
+
+## Preview the page
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit [localhost:3000](http://localhost:3000). At a narrow viewport, check that the title fits and the cards stack. Press Tab to find the course-planning link. The preview cards should not behave like buttons.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Editing the directory
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+[The page](app/page.tsx) contains the card copy and link. [The layout](app/layout.tsx) sets the page title, description and Inter font. The font is loaded through Next.js from Google, so a fresh build may need network access. The [logo](public/logo.png) ships with the page.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+If a preview becomes available, replace its static container with a descriptive link and verify both keyboard focus and the destination. `npm run lint` and `npm run build` are defined in [package.json](package.json).

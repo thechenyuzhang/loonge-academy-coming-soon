@@ -5,8 +5,8 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "LoongAcademy",
-  description: "LoongAcademy",
+  title: "Loong.Academy | Course planning and upcoming tools",
+  description: "Explore PlanMyCourses and preview two planned student assistants.",
 };
 
 export default function RootLayout({
